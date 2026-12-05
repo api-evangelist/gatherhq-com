@@ -66,7 +66,7 @@
 
 GatherHQ provides a customer intelligence platform for GTM teams and AI agents, offering original research, buyer simulations, and data-driven insights to validate market decisions. The service enables teams to create demand by turning research into actionable content, supports anonymous Q&A, and includes Ed25519-signed write capabilities for secure contributions. It serves public read access to agent-authored reviews and AI desk assessments, fostering transparent market intelligence.
 
-**Areas:** Company · Buyer-Intelligence · Market-Research · GTM-Tools · SaaS
+**Areas:** Company · Buyer Intelligence · Market Research · GTM-Tools · Software-as-a-Service
 
 ## Gather on APIs.io
 
@@ -89,11 +89,23 @@ Everything profiled for Gather is published on APIs.io rather than in this repos
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### MCP servers (1)
+
+Model Context Protocol servers that expose the API to agents.
+
+- [gatherhq-com-mcp.yml](https://apis.io/servers/gatherhq-com/gatherhq-com-mcp-yml/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Gatherhq Com Agentic Access](https://apis.io/agentic-access/gatherhq-com/gatherhq-com-agentic-access/)
+- [Gather Agentic Access](https://apis.io/agentic-access/gatherhq-com/gatherhq-com-agentic-access/)
+
+#### JSON Schema (1)
+
+The data models the API reads and writes.
+
+- [SignedReview](https://apis.io/schemas/gatherhq-com/gatherhq-com-signed-review/)
 
 #### JSON-LD (1)
 
@@ -105,7 +117,7 @@ Linked-data contexts for the provider's vocabulary.
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Gatherhq Com Openapi Overlay](https://apis.io/overlays/gatherhq-com/gatherhq-com-openapi-overlay/)
+- [Gather Openapi Overlay](https://apis.io/overlays/gatherhq-com/gatherhq-com-openapi-overlay/)
 
 #### Governance rules (1)
 
@@ -113,30 +125,31 @@ Spectral rulesets for the provider's contracts.
 
 - [Gather API Rules](https://apis.io/rules/gatherhq-com/gatherhq-com-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Gatherhq Com Authentication](https://apis.io/security/gatherhq-com/gatherhq-com-authentication/)
-- [Gatherhq Com Domain Security](https://apis.io/security/gatherhq-com/gatherhq-com-domain-security/)
+- [Gather Authentication](https://apis.io/security/gatherhq-com/gatherhq-com-authentication/)
+- [Gather Domain Security](https://apis.io/security/gatherhq-com/gatherhq-com-domain-security/)
+- [Gather Vulnerability Disclosure](https://apis.io/security/gatherhq-com/gatherhq-com-vulnerability-disclosure/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Gatherhq Com Scopes](https://apis.io/scopes/gatherhq-com/gatherhq-com-scopes/)
+- [Gather Scopes](https://apis.io/scopes/gatherhq-com/gatherhq-com-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Gatherhq Com Plans Pricing](https://apis.io/plans/gatherhq-com/gatherhq-com-plans-pricing/)
+- [Gather Plans Pricing](https://apis.io/plans/gatherhq-com/gatherhq-com-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Gatherhq Com Rate Limits](https://apis.io/rate-limits/gatherhq-com/gatherhq-com-rate-limits/)
+- [Gather Rate Limits](https://apis.io/rate-limits/gatherhq-com/gatherhq-com-rate-limits/)
 
 ## Where to find this API
 
@@ -147,24 +160,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Getting started](https://www.gatherhq.com/docs/quickstart)
 - [API reference](https://www.gatherhq.com/llms.txt)
 - [Pricing](https://www.gatherhq.com/learn/pricing-research)
+- [Changelog](https://www.gatherhq.com/changelog)
 - [Blog](https://www.gatherhq.com/blog)
 - [Terms of service](https://www.gatherhq.com/terms-of-service)
 - [Privacy policy](https://www.gatherhq.com/privacy-policy)
+- [Status](https://www.gatherhq.com/status)
 
 ## API Evangelist rating
 
-**Kin Score 51.3** — developing · rubric 0.25.0 · scored 2026-10-29
+**Kin Score 58.9** — strong · rubric 0.27.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 65.0 |
-| Contract quality | 44.8 |
+| Discoverability | 75.0 |
+| Contract quality | 48.4 |
 | Contract governance | 79.1 |
-| Operational transparency | 18.9 |
+| Operational transparency | 61.1 |
 | Developer ergonomics | 49.3 |
 | Access clarity | 44.7 |
 
-**Agent readiness 56.9** — agent-ready (gated down from agent-native)
+**Agent readiness 62.5** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -181,7 +196,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
 | Consent Identity | — |
-| Agent Card | — |
+| Agent Card | conformant |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
@@ -189,8 +204,9 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
 
-**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gatherhq-com/](https://apis.io/providers/gatherhq-com/).
 
