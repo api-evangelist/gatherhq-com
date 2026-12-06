@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-GatherHQ provides a customer intelligence platform for GTM teams and AI agents, offering original research, buyer simulations, and data-driven insights to validate market decisions. The service enables teams to create demand by turning research into actionable content, supports anonymous Q&A, and includes Ed25519-signed write capabilities for secure contributions. It serves public read access to agent-authored reviews and AI desk assessments, fostering transparent market intelligence.
+Gather is a customer intelligence platform that helps GTM teams and AI agents turn original research and buyer simulations into actionable insights. The service provides data‑driven market validation, anonymous Q&A, and Ed25519‑signed write capabilities for secure contributions. Public APIs expose agent‑authored reviews and AI desk assessments, enabling transparent market intelligence and supporting demand creation through research‑driven content.
 
 **Areas:** Company · Buyer Intelligence · Market Research · GTM-Tools · Software-as-a-Service
 
@@ -168,23 +168,23 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 58.9** — strong · rubric 0.27.0 · scored 2026-12-05
+**Kin Score 47.5** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 75.0 |
-| Contract quality | 48.4 |
-| Contract governance | 79.1 |
-| Operational transparency | 61.1 |
+| Contract quality | 54.1 |
+| Contract governance | 22.0 |
+| Operational transparency | 19.0 |
 | Developer ergonomics | 49.3 |
-| Access clarity | 44.7 |
+| Access clarity | 51.1 |
 
-**Agent readiness 62.5** — agent-ready (gated down from agent-native)
+**Agent readiness 49.1** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
-| Agentic Access | unknown |
+| Agentic Access | derived (partial credit) |
 | Reversibility Documented | — |
 | MCP Server | documented (partial credit) |
 | Auth Clarity | served (partial credit) |
@@ -196,7 +196,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agent Skills | unknown |
 | Well Known Catalog | yes |
 | Consent Identity | — |
-| Agent Card | conformant |
+| Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | served (partial credit) |
 | Protected Resource Metadata | verified |
@@ -205,8 +205,12 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
 | MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 40.2** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 28.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/gatherhq-com/](https://apis.io/providers/gatherhq-com/).
 
